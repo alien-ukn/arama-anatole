@@ -95,7 +95,6 @@ images=["images/250729-ws113.jpg"]
 {{< figure src="04.jpg" alt="Арама Анна" class="medium" >}}
 {{< figure src="05.jpg" alt="Арама Анна" class="medium" >}}
 {{< figure src="06.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="07.jpg" alt="Арама Анна" class="medium" >}}
 {{< figure src="08.jpg" alt="Арама Анна" class="medium" >}}
 {{< figure src="09.jpg" alt="Арама Анна" class="medium" >}}
 {{< figure src="10.jpg" alt="Арама Анна" class="medium" >}}
