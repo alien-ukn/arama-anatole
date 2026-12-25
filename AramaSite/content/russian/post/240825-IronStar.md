@@ -68,8 +68,8 @@ categories = [
 
 
 
-{{< figure src="01.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="02.jpg" alt="Arama Anna" class="medium" >}}
+{{< figure src="01.jpg" alt="Финишный коридор IronStar Крылатское с болельщиками, вдали здание МГУ" class="medium" >}}
+{{< figure src="02.jpg" alt="Велоэтап IronStar на фоне небоскрёбов Москва-Сити" class="medium" >}}
 
 
 

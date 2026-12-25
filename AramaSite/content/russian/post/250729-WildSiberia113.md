@@ -89,27 +89,27 @@ images=["images/250729-ws113.jpg"]
 Вечером на базе был костер. Шаман посвящал финишеров в экстремальные триатлеты. Гонка Wild Siberia — это уникальное событие, позволившее прийти к душевному покою в себе и увидеть столь любимый мною вид спорта совсем с другой стороны. Преодоление, новые виды активности, невероятная красота, исключительные условия, антураж — за всем этим я хочу вернуться еще раз.
 
 
-{{< figure src="01.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="02.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="03.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="04.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="05.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="06.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="08.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="09.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="10.jpg" alt="Арама Анна" class="medium" >}}
+{{< figure src="01.jpg" alt="Подготовка велосипеда ночью перед стартом Wild Siberia" class="medium" >}}
+{{< figure src="02.jpg" alt="Предрассветное небо над алтайской тайгой" class="medium" >}}
+{{< figure src="03.jpg" alt="В гидрокостюме у костра перед стартом" class="medium" >}}
+{{< figure src="04.jpg" alt="Плавание в тёмной воде с оранжевым буйком" class="medium" >}}
+{{< figure src="05.jpg" alt="Выход из озера после плавания на Wild Siberia" class="medium" >}}
+{{< figure src="06.jpg" alt="Последние метры плавания у берега с флагом Wild Siberia" class="medium" >}}
+{{< figure src="08.jpg" alt="Переодевание в первой транзитной зоне на лесной дороге" class="medium" >}}
+{{< figure src="09.jpg" alt="Бег через лес к велосипеду после плавания" class="medium" >}}
+{{< figure src="10.jpg" alt="Застёгивание велошлема перед велоэтапом" class="medium" >}}
 
-{{< figure src="11.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="12.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="13.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="14.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="15.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="16.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="17.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="18.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="19.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="20.jpg" alt="Арама Анна" class="medium" >}}
+{{< figure src="11.jpg" alt="Велоэтап Wild Siberia на фоне снежных гор" class="medium" >}}
+{{< figure src="12.jpg" alt="Велоэтап на горной дороге Алтая" class="medium" >}}
+{{< figure src="13.jpg" alt="Снежные вершины Алтая под облаками" class="medium" >}}
+{{< figure src="14.jpg" alt="Подъём с палками на беговом этапе Wild Siberia 113" class="medium" >}}
+{{< figure src="15.jpg" alt="Каменистый подъём к финишу с номером 157" class="medium" >}}
+{{< figure src="16.jpg" alt="Чёрно-белый портрет ночью после гонки" class="medium" >}}
+{{< figure src="17.jpg" alt="Вручение деревянной медали финишёра Wild Siberia" class="medium" >}}
+{{< figure src="18.jpg" alt="Шаман наносит рисунок на лицо перед костром" class="medium" >}}
+{{< figure src="19.jpg" alt="Финиш Wild Siberia 113 с лентой «Легенда»" class="medium" >}}
+{{< figure src="20.jpg" alt="Профиль с боевой раскраской на щеке у костра" class="medium" >}}
 
 
-{{< figure src="21.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="22.jpg" alt="Арама Анна" class="medium" >}}
+{{< figure src="21.jpg" alt="Силуэт на фоне высокого пламени костра" class="medium" >}}
+{{< figure src="22.jpg" alt="Селфи вдвоём на тропе рядом с черепом животного" class="medium" >}}

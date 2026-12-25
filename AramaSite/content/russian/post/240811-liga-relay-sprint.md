@@ -45,8 +45,8 @@ categories = [
 Ощущения от гоки 10/10
 
 
-{{< figure src="01.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="02.jpg" alt="Arama Anna" class="medium" >}}
+{{< figure src="01.jpg" alt="Команда эстафеты с медалями и флагом центра горной подготовки 8848" class="medium" >}}
+{{< figure src="02.jpg" alt="Награждение команд спринт-эстафеты Лиги Триатлона на пьедестале" class="medium" >}}
 
 
 

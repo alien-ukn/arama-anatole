@@ -37,7 +37,7 @@ categories = [
 - **Финиш 4:30:57**
 
 
-# Первая гонка сезона: восторг и вызов
+## Первая гонка сезона: восторг и вызов
 
 На прошлых выходных состоялась моя первая гонка сезона и моя первая крупная мировая гонка по совместительству. Прошло 1,5 недели, а единственное, что осталось от этого старта - полный восторг.
 
@@ -66,16 +66,16 @@ categories = [
 ## Результаты
 Оказалось, что на беге я обогнала двух девочек, а с победительницей нас разделили всего 37 секунд. Думала после старта, был ли момент, где можно было бы сделать что-то быстрее на эти 37 секунд, и не нашла его. Это был действительно максимум.
 
-{{< figure src="01.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="02.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="03.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="04.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="05.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="06.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="07.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="08.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="09.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="10.jpg" alt="Арама Анна" class="medium" >}}
+{{< figure src="01.jpg" alt="Финишная арка The Championship в Шаморине" class="medium" >}}
+{{< figure src="02.jpg" alt="Радуга и грозовое небо над стадионом в Шаморине" class="medium" >}}
+{{< figure src="03.jpg" alt="Велосипед с номером 469 в транзитной зоне The Championship" class="medium" >}}
+{{< figure src="04.jpg" alt="С медалью финишёра после гонки в Шаморине" class="medium" >}}
+{{< figure src="05.jpg" alt="Велоэтап в аэродинамической посадке среди деревьев" class="medium" >}}
+{{< figure src="06.jpg" alt="Беговой этап в Шаморине, большой палец вверх" class="medium" >}}
+{{< figure src="07.jpg" alt="С наградой у баннера Welcome to The Championship" class="medium" >}}
+{{< figure src="08.jpg" alt="Выход из воды после плавательного этапа в Шаморине" class="medium" >}}
+{{< figure src="09.jpg" alt="Двое спортсменов на велоэтапе The Championship" class="medium" >}}
+{{< figure src="10.jpg" alt="Беговой этап по траве под флагами стран-участниц" class="medium" >}}
 
 
 {{< instagram DKZ1jAJqZst >}}

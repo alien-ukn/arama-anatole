@@ -59,16 +59,16 @@ categories = [
 
 Отнесу этот старт к разряду важного жизненного и соревновательного опыта. Да, сегодня я проиграла, но эта история научила меня вовремя слушать организм и не строить иллюзий по поводу готовности. Чудес не бывает. Что ж, вернусь сильнее в следующем сезоне, а пока меня ждет классный отпуск в красочном Узбекистане.
 
-{{< figure src="01.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="02.jpg" alt="Arama Anna" class="medium" >}}
-{{< figure src="03.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="04.jpg" alt="Arama Anna" class="medium" >}}
-{{< figure src="05.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="06.jpg" alt="Arama Anna" class="medium" >}}
-{{< figure src="07.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="08.jpg" alt="Arama Anna" class="medium" >}}
-{{< figure src="09.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="10.jpg" alt="Arama Anna" class="medium" >}}
+{{< figure src="01.jpg" alt="Поворот на велоэтапе Challenge Samarkand 2025" class="medium" >}}
+{{< figure src="02.jpg" alt="Велоэтап по дороге вдоль старой стены в Самарканде" class="medium" >}}
+{{< figure src="03.jpg" alt="Велоэтап мимо старинного портала с мозаикой" class="medium" >}}
+{{< figure src="04.jpg" alt="Беговой этап по солнечной улице Самарканда" class="medium" >}}
+{{< figure src="05.jpg" alt="Бег вдвоём вдоль канала на Challenge Samarkand" class="medium" >}}
+{{< figure src="06.jpg" alt="Беговой этап у воды в белой кепке и очках" class="medium" >}}
+{{< figure src="07.jpg" alt="Бег вдвоём с сокомандником по парковой дорожке" class="medium" >}}
+{{< figure src="08.jpg" alt="Беговой этап у декоративных арок на берегу канала" class="medium" >}}
+{{< figure src="09.jpg" alt="Финиш под аркой Challenge Samarkand 2025" class="medium" >}}
+{{< figure src="10.jpg" alt="Отдых и улыбка после гонки в Самарканде" class="medium" >}}
 
 
 

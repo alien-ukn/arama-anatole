@@ -91,18 +91,18 @@ Wild Siberia Xtreme Triathlon
 
 
 
-{{< figure src="01.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="04.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="14.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="11.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="05.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="08.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="09.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="03.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="12.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="02.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="13.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="15.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="06.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="07.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="10.jpg" alt="Арама Анна" class="medium" >}}
+{{< figure src="01.jpg" alt="Корова отдыхает на поле у села под горой" class="medium" >}}
+{{< figure src="04.jpg" alt="Со стартовым номером 157 у баннера Wild Siberia" class="medium" >}}
+{{< figure src="14.jpg" alt="Подготовка велосипеда ночью перед стартом" class="medium" >}}
+{{< figure src="11.jpg" alt="Силуэт на фоне пламени костра" class="medium" >}}
+{{< figure src="05.jpg" alt="Поворот горного шоссе, вдали снежные вершины" class="medium" >}}
+{{< figure src="08.jpg" alt="Степь и горы вдоль Чуйского тракта" class="medium" >}}
+{{< figure src="09.jpg" alt="Прямая дорога через степь навстречу солнцу" class="medium" >}}
+{{< figure src="03.jpg" alt="Селфи вдвоём на тропе рядом с черепом животного" class="medium" >}}
+{{< figure src="12.jpg" alt="Финиш Wild Siberia 113 с лентой «Легенда»" class="medium" >}}
+{{< figure src="02.jpg" alt="Вдвоём на вершине после финиша" class="medium" >}}
+{{< figure src="13.jpg" alt="Вдвоём с деревянными медалями финишёров Wild Siberia" class="medium" >}}
+{{< figure src="15.jpg" alt="Профиль с боевой раскраской на щеке у костра" class="medium" >}}
+{{< figure src="06.jpg" alt="Ночное фото с шаманами в традиционных костюмах" class="medium" >}}
+{{< figure src="07.jpg" alt="Завтрак на подносе: каша, хлеб, масло и чай" class="medium" >}}
+{{< figure src="10.jpg" alt="Селфи в самолёте по дороге домой" class="medium" >}}
