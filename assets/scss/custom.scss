@@ -2,7 +2,6 @@
 
 $ink: #1b2a30;
 $water: #123c4a;
-$action: #c23a12;
 $gold: #f4d35e;
 $muted: #56666d;
 $line: #d5dee1;
@@ -49,12 +48,21 @@ $num: 'Sofia Sans Extra Condensed', 'Arial Narrow', sans-serif;
   margin: 8px 0;
   padding: 12px 24px;
   border-radius: 4px;
-  background: $action;
+  background: $water;
   color: #fff;
   font-weight: 600;
 
   &:hover {
-    background: $ink;
+    background: $swim;
+  }
+}
+
+.html .site-footer .contact-button {
+  background: #fff;
+  color: $water;
+
+  &:hover {
+    background: $gold;
   }
 }
 
@@ -338,6 +346,15 @@ $num: 'Sofia Sans Extra Condensed', 'Arial Narrow', sans-serif;
 
 .leg--rest {
   color: $muted;
+}
+
+.html .post__content a:not([class]) {
+  color: $ink;
+  text-decoration: underline 2px $swim;
+
+  &:hover {
+    color: $swim;
+  }
 }
 
 // Колонка текста; одиночное фото шире текста, соседние встают парами
