@@ -26,6 +26,17 @@ jobs:
         working-directory: ./AramaSite
         run: hugo --gc --minify
 
+      # Старые адреса /russian/... есть в поиске: перенаправляем их на адреса без префикса
+      - name: Redirect old /russian/ URLs
+        working-directory: ./AramaSite/public
+        run: |
+          find . -name index.html -not -path './russian/*' -not -path './tags/*' -not -path './categories/*' -not -path './series/*' -not -path './page/*' -printf '%P\n' |
+          while IFS= read -r f; do
+            url="https://arama.pro/${f%index.html}"
+            mkdir -p "russian/$(dirname "$f")"
+            printf '<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>%s</title><link rel="canonical" href="%s"><meta http-equiv="refresh" content="0; url=%s"></head></html>\n' "$url" "$url" "$url" > "russian/$f"
+          done
+
       - name: Install rclone
         run: |
           curl -O https://downloads.rclone.org/rclone-current-linux-amd64.deb
