@@ -19,7 +19,7 @@ Wild Siberia Xtreme Triathlon
 Неделя первая
 
 <!--more-->
-# 🏔️ Путешествие на Алтай. Неделя первая
+## 🏔️ Путешествие на Алтай. Неделя первая
 
 *Прежде всего хочется сказать спасибо моей команде Lyatskiy Team, без помощи которой этой поездки бы не было. В планах на сезон поездки на Алтай не было, но я безмерно счастлива, что она случилась. Поездка состоялась в приятной компании тренеров: Маши Гостевой и Андрея Ляцкого.*
 
@@ -101,21 +101,21 @@ Wild Siberia Xtreme Triathlon
 *Неделя адаптации к алтайским условиям завершена!*  
 
 
-{{< figure src="01.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="02.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="03.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="04.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="05.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="06.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="07.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="08.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="09.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="10.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="11.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="12.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="13.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="14.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="15.jpg" alt="Арама Анна" class="medium" >}}
+{{< figure src="01.jpg" alt="Под вывеской «Копчёная рыба, крепкий кофе, раф» у дороги на Алтае" class="medium" >}}
+{{< figure src="02.jpg" alt="Селфи на вершине у ретранслятора" class="medium" >}}
+{{< figure src="03.jpg" alt="Привал на каменистом перевале с видом на снежные горы" class="medium" >}}
+{{< figure src="04.jpg" alt="На камне с трекинговыми палками на фоне гор Алтая" class="medium" >}}
+{{< figure src="05.jpg" alt="Селфи у горного озера во время похода" class="medium" >}}
+{{< figure src="06.jpg" alt="Прибытие в аэропорт Горно-Алтайск" class="medium" >}}
+{{< figure src="07.jpg" alt="На альпийском лугу рядом с табуном лошадей" class="medium" >}}
+{{< figure src="08.jpg" alt="Поле и лесистая гора под вечерними облаками" class="medium" >}}
+{{< figure src="09.jpg" alt="Грунтовая дорога и снежный хребет на горизонте" class="medium" >}}
+{{< figure src="10.jpg" alt="У флага на вершине над посёлком" class="medium" >}}
+{{< figure src="11.jpg" alt="На горном склоне с номером 84 трейла Wild Peak" class="medium" >}}
+{{< figure src="12.jpg" alt="Селфи на плато, позади снежный хребет" class="medium" >}}
+{{< figure src="13.jpg" alt="На берегу лесного озера вечером" class="medium" >}}
+{{< figure src="14.jpg" alt="Лесное озеро и горы в вечернем свете" class="medium" >}}
+{{< figure src="15.jpg" alt="Селфи вдвоём перед стартом трейла" class="medium" >}}
 
 
 

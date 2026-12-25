@@ -16,7 +16,7 @@ categories = [
 путь от болезни к лучшей форме
 🥇
 <!--more-->
-# Триатлонный сезон 2024: путь от болезни к лучшей форме
+## Триатлонный сезон 2024: путь от болезни к лучшей форме
 
 ## 🏁 Успешное завершение сезона
 Триатлонный сезон 2024 закончился на позитивной ноте с **личным рекордом на 113** и **победой в абсолюте в Самарканде (4.45)**, а соревновательный сезон завершился **личным рекордом на Гатчинском полумарафоне (1:30:50)**.
@@ -103,16 +103,16 @@ categories = [
 
 Все тренировочные данные доступны в [Strava](https://www.strava.com)
 
-{{< figure src="01.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="02.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="03.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="04.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="05.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="06.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="07.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="08.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="09.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="10.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="11.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="12.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="13.jpg" alt="Арама Анна" class="medium" >}}
+{{< figure src="01.jpg" alt="Трое велосипедистов на остановке во время весенних сборов" class="medium" >}}
+{{< figure src="02.jpg" alt="Вдвоём на горной тропе на фоне снежных вершин" class="medium" >}}
+{{< figure src="03.jpg" alt="Отдых дома рядом с тёмным котом" class="medium" >}}
+{{< figure src="04.jpg" alt="Тарелка с пельменями, спагетти, мясом в соусе и овощами" class="medium" >}}
+{{< figure src="05.jpg" alt="На вершине хребта во время похода, внизу зелёные холмы" class="medium" >}}
+{{< figure src="06.jpg" alt="Отдых за столиком на улице между тренировками" class="medium" >}}
+{{< figure src="07.jpg" alt="На скамейке у старой крепостной стены с видом на горы" class="medium" >}}
+{{< figure src="08.jpg" alt="Селфи в велошлеме на берегу озера Рица" class="medium" >}}
+{{< figure src="09.jpg" alt="Селфи на фоне неба, волосы развевает ветер" class="medium" >}}
+{{< figure src="10.jpg" alt="Селфи в велошлеме перед тренировкой" class="medium" >}}
+{{< figure src="11.jpg" alt="Селфи после велотренировки под дождём, лицо и куртка в брызгах грязи" class="medium" >}}
+{{< figure src="12.jpg" alt="На велосипеде для триатлона на улице горного посёлка" class="medium" >}}
+{{< figure src="13.jpg" alt="Озеро Рица с лодочными причалами и снежными горами" class="medium" >}}

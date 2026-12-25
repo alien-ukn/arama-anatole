@@ -68,11 +68,11 @@ images=["images/251109-gatchinahalf.jpg"]
 1. Нужно слушать свой организм на тренировках и сравнивать себя только с собой, а не с теми, кто тебя обогнал на тренировке
 2. Нужно быть смелее в моментах, когда страшно залезть в новые скорости. Мне явно надо меньше думать на тренировках и больше двигаться из интереса к новым вершинам и горизонтам.
 
-{{< figure src="01.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="02.jpg" alt="Arama Anna" class="medium" >}}
-{{< figure src="03.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="04.jpg" alt="Arama Anna" class="medium" >}}
-{{< figure src="05.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="06.jpg" alt="Arama Anna" class="medium" >}}
+{{< figure src="01.jpg" alt="Бегуны на мокрой улице Гатчины у колонны с орлом" class="medium" >}}
+{{< figure src="02.jpg" alt="Бег с номером 2120 по мокрой дороге среди деревьев" class="medium" >}}
+{{< figure src="03.jpg" alt="Гатчинский полумарафон: бег мимо зрителей по брусчатке" class="medium" >}}
+{{< figure src="04.jpg" alt="Бег по центру Гатчины вдоль ограждений со зрителями" class="medium" >}}
+{{< figure src="05.jpg" alt="Группа бегунов на трассе Гатчинского полумарафона" class="medium" >}}
+{{< figure src="06.jpg" alt="Бег по мокрой мостовой на фоне осенних деревьев" class="medium" >}}
 
 {{< instagram DQ4BcM3DFts >}}

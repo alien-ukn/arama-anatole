@@ -74,14 +74,14 @@ categories = [
 А самой приятной частью поездки стала квалификация на Чемпионат мира Challenge в Словакии в мае 2025. Кто знает, доеду ли я до него, но это однозначно больше достижение для меня.
 
 
-{{< figure src="01.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="02.jpg" alt="Arama Anna" class="medium" >}}
-{{< figure src="03.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="04.jpg" alt="Arama Anna" class="medium" >}}
-{{< figure src="05.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="06.jpg" alt="Arama Anna" class="medium" >}}
-{{< figure src="07.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="08.jpg" alt="Arama Anna" class="medium" >}}
+{{< figure src="01.jpg" alt="Беговой этап Challenge Samarkand 2024 в солнечный день" class="medium" >}}
+{{< figure src="02.jpg" alt="Тарелка узбекского плова с мясом и яйцом" class="medium" >}}
+{{< figure src="03.jpg" alt="Медресе с высоким порталом на площади Регистан в Самарканде" class="medium" >}}
+{{< figure src="04.jpg" alt="Фото с двумя спортсменами в стартовом городке Challenge Samarkand" class="medium" >}}
+{{< figure src="05.jpg" alt="Поиск своего имени на стене участников Challenge Samarkand" class="medium" >}}
+{{< figure src="06.jpg" alt="Церемония награждения Challenge Samarkand на красной сцене" class="medium" >}}
+{{< figure src="07.jpg" alt="Велоэтап мимо старинного портала с мозаикой в Самарканде" class="medium" >}}
+{{< figure src="08.jpg" alt="Перед стартом плавания в гидрокостюме и красной шапочке" class="medium" >}}
 
 
 

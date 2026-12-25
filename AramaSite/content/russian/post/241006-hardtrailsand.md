@@ -46,6 +46,6 @@ T30 **3:41:24**
 Так гораааздо веселее)
 
 
-{{< figure src="01.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="02.jpg" alt="Арама Анна" class="medium" >}}
-{{< figure src="03.jpg" alt="Арама Анна" class="medium" >}}
+{{< figure src="01.jpg" alt="Подъём по крутому песчаному склону на Hard Trail Sand" class="medium" >}}
+{{< figure src="02.jpg" alt="Песчаная тропа под линией электропередачи, впереди крутой подъём" class="medium" >}}
+{{< figure src="03.jpg" alt="Участники трейла переходят лесную реку по поваленным стволам" class="medium" >}}
