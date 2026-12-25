@@ -3,6 +3,7 @@ author = "Arama Anna"
 title = "Challenge Samarkand 2024"
 date = "2024-09-08"
 description = "Победа в абсолюте на Challenge Samarkand 2024 с результатом 4:45:21: погода от +11 до +33°C, трасса, ветер и старт рядом с мировой элитой"
+race = { time = "4:45:21", kind = "Половинка", where = "Самарканд, Узбекистан", place = "1 место в абсолюте", win = true, splits = ["28:47", "2:07", "2:29:04", "1:55", "1:43:25"] }
 tags = [
     "half",
     "Challenge",

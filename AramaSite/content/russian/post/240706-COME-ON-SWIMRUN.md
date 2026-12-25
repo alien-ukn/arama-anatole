@@ -3,6 +3,7 @@ author = "Arama Anna"
 title = "COME ON SWIMRUN 2024"
 date = "2024-07-16"
 description = "COME ON SWIMRUN 2024 в Ленинградской области: первый свимран в паре, финиш 2:01:14 и 1 место среди смешанных пар"
+race = { time = "2:01:14", kind = "Свимран в паре", where = "Ленинградская область", place = "1 место среди смешанных пар", win = true }
 tags = [
     "1 место",
     "Come On"

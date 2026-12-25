@@ -1,43 +1,21 @@
-{{- $authorName := "" -}}
-{{- with .context.Site.Params.author -}}
-  {{- if reflect.IsMap . -}}
-    {{- with .name -}}
-      {{- $authorName = . -}}
-    {{- end -}}
-  {{- else -}}
-    {{- $authorName = . -}}
-  {{- end -}}
-{{- end -}}
-<footer class="footer footer__{{ .footerClassModifier }}">
-  <ul
-    class="footer__list {{ with .context.Site.Params.doNotLoadAnimations }}
-      .
-    {{ else }}
-      animated fadeInDown
-    {{ end }}"
-  >
-    <li class="footer__item">
-      &copy;
-      {{ if isset .context.Site.Params "copyright" }}
-        {{ replace .context.Site.Params.copyright "{{ YEAR }}" (now.Format "2006") | markdownify }}
-      {{ else }}
-        {{ $authorName }}
-        {{ now.Format "2006" }}
-      {{ end }}
-    </li>
-    {{ range .context.Site.Menus.footer }}
-      <li class="footer__item">
-        <a
-          class="link"
-          href="{{ .URL }}"
-          {{ if strings.HasPrefix .URL "http" }}
-            target="_blank" rel="noopener noreferrer"
-          {{ end }}
-          title="{{ .Title }}"
-        >
-          {{ .Name }}
-        </a>
-      </li>
-    {{ end }}
-  </ul>
+{{- $p := .context.Site.Params -}}
+<footer class="site-footer">
+  {{- if ne .context.RelPermalink "/coach/" }}
+    <div class="site-footer__coach">
+      <div>
+        <h2>Тренируйтесь со мной</h2>
+        <p>Очно в Санкт-Петербурге и дистанционно из любого региона. Научу плавать с нуля, подготовлю к первому старту, помогу улучшить технику.</p>
+      </div>
+      {{ partial "contact-button.html" .context }}
+    </div>
+  {{- end }}
+  <div class="site-footer__links">
+    {{- range .context.Site.Menus.footer }}
+      <a href="{{ .URL }}">{{ .Name }}</a>
+    {{- end }}
+    {{- range $p.socialIcons }}
+      <a href="{{ .url }}" target="_blank" rel="noopener me" aria-label="{{ .title }}" title="{{ .title }}"><i class="{{ .icon }}" aria-hidden="true"></i></a>
+    {{- end }}
+    <span>&copy; {{ $p.title }} {{ now.Format "2006" }}</span>
+  </div>
 </footer>

@@ -1,0 +1,25 @@
+{{- /* Шапка поста о гонке: время, место, доли этапов. Данные в поле race поста. */ -}}
+{{- $r := .Params.race -}}
+<div class="race">
+  <h1>{{ .Title }}</h1>
+  <p class="muted">{{ with $r.where }}{{ . }}, {{ end }}{{ time.Format "2 January 2006" .Date }}</p>
+  <div class="race__result">
+    {{ with $r.time }}<p class="race__time">{{ . }}</p>{{ end }}
+    <p class="race__place">{{ with $r.kind }}{{ . }}<br>{{ end }}{{ with $r.place }}<strong{{ if $r.win }} class="win"{{ end }}>{{ . }}</strong>{{ end }}{{ with $r.note }}<br>{{ . }}{{ end }}</p>
+  </div>
+</div>
+{{- with $r.splits }}
+  {{- $legs := slice "Плавание" "Т1" "Велогонка" "Т2" "Бег" }}
+  {{- $css := slice "swim" "rest" "bike" "rest" "run" }}
+  <div class="race__bar" aria-hidden="true">
+    {{- range $i, $t := . }}
+      {{- $sec := 0 }}{{ range split $t ":" }}{{ $sec = add (mul $sec 60) (int (strings.TrimPrefix "0" .)) }}{{ end }}
+      <div class="leg--{{ index $css $i }}" style="flex-grow: {{ $sec }}"></div>
+    {{- end }}
+  </div>
+  <dl class="race__splits">
+    {{- range $i, $t := . }}
+      <div class="leg--{{ index $css $i }}"><dt>{{ index $legs $i }}</dt><dd>{{ $t }}</dd></div>
+    {{- end }}
+  </dl>
+{{- end }}

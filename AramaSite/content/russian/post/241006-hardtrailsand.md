@@ -3,6 +3,7 @@ author = "Arama Anna"
 title = "Hard trail Sand 2024"
 date = "2024-10-06"
 description = "Hard Trail Sand 2024 в Семиозерье: первые 30 км трейла, песчаные горы, броды по горло и болота. Финиш 3:41:24 и море удовольствия"
+race = { time = "3:41:24", kind = "Трейл, 30 км", where = "Семиозерье", place = "5 место в категории" }
 tags = [
     "30km",
     "Hard Trail Sand"

@@ -13,7 +13,7 @@ customJs = []
 mainSections = ["post"]
 #images = ["images/site-feature-tumba1.png"]
 images=["images/profile.jpg"]
-doNotLoadAnimations = false
+doNotLoadAnimations = true
 # Form Spree Contact Form
 #contactFormAction = "https://formspree.io/f/your-form-hash-here"
 #contactFormReCaptcha = "your-site-key-here"
@@ -31,6 +31,7 @@ listDateFormat = "02.01.2006"
 # postSectionName = "blog"
 relatedPosts =false
 numberOfRelatedPosts = 2
+googleFonts = ["Golos+Text:wght@400;500;600", "Sofia+Sans+Extra+Condensed:wght@600;700"]
 disableTitleCapitalization = true
 disableArchiveTitleStyling = true
 disableLanguageSwitchingButton = true

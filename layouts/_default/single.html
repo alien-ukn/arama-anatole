@@ -11,13 +11,15 @@
         <img class="post__thumbnail" src="{{ .Params.thumbnail | relURL }}" alt="Thumbnail image" />
       </div>
     {{ end }}
+    {{ if .Params.race }}{{ partial "race-header.html" . }}{{ end }}
     <div class="post__content">
-      {{ if (eq .Site.Params.disableTitleCapitalization true) }}
+      {{ if .Params.race }}
+      {{ else if (eq .Site.Params.disableTitleCapitalization true) }}
         <h1>{{ .Title }}</h1>
       {{ else }}
         <h1>{{ title .Title }}</h1>
       {{ end }}
-      {{ if or (eq .Type "post") (eq .Type .Site.Params.postSectionName) }}
+      {{ if and (not .Params.race) (eq .Type "post") }}
         <ul class="post__meta">
           <li class="post__meta-item">
             <em class="fas fa-calendar-day post__meta-icon"></em>
@@ -52,7 +54,8 @@
         {{- partial "toc.html" . -}}
       {{- end -}}
 
-      {{ .Content }}
+      {{- /* Время и медаль из вводной уже стоят в шапке гонки */ -}}
+      {{ if (.Params.race | default dict).time }}{{ .ContentWithoutSummary }}{{ else }}{{ .Content }}{{ end }}
 
       {{- if isset .Params "series" -}}
         {{- partial "series.html" . -}}

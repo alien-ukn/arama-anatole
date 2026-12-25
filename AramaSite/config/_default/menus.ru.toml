@@ -1,68 +1,35 @@
-  [[main]]
-  name = "Главная"
-  identifier = "home"
-  weight = 100
-  url = "/"
-
-  [[main]]
-  name = "Блог"
-  weight = 200
-  identifier = "posts"
-  url = "/post/"
-
-#  [[main]]
-#  name = "Portfolio"
-#  weight = 300
-#  identifier = "portfolio"
-#  url = "/portfolio/"
-
-  [[main]]
-  name = "Обо мне"
-  weight = 400
-  identifier = "about"
-  url = "/about/"
-
-#  [[main]]
-#  name = "Accomplishments"
-#  weight = 500
-#  identifier = "accomplishments"
+[[main]]
+name = "Старты"
+url = "/#starts"
+weight = 10
 
 [[main]]
+name = "Дневники"
+url = "/#diary"
+weight = 20
+
+[[main]]
+name = "Тренировки"
+url = "/coach/"
+weight = 30
+
+[[main]]
+name = "Обо мне"
+url = "/about/"
+weight = 40
+
+[[footer]]
+name = "Все записи"
+url = "/post/"
+weight = 10
+
+[[footer]]
 name = "Награды"
-weight = 510
-identifier = "awards"
 url = "/awards/"
-#parent = "accomplishments"  
+weight = 20
 
-#  [[main]]
-#  name = "Сертификаты"
-#  weight = 520
-#  identifier = "certifications"
-#  url = "/certifications/"
+[[footer]]
+name = "Мои тренеры"
+url = "/mycoach/"
+weight = 30
 
-  [[main]]
-  name = "Я Тренер"
-  weight = 520
-  identifier = "coach"
-  url = "/coach/"
-
-
-
-   [[main]]
-  name = "Мои Тренеры"
-  weight = 550
-  identifier = "mycoach"
-  url = "/mycoach/"
- # parent = "accomplishments"
-
- # [[main]]
- # name = "Контакты"
- # weight = 600
- # identifier = "contact"
- # url = "/contact/"
-
-  #[[footer]]
-  #name = "imprint"
-  #weight = 1
-  #identifier = "imprint"
-  #url = "/imprint/"

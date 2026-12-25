@@ -3,6 +3,7 @@ author = "Arama Anna"
 title = "Wild Peak 12k  и обзор трейловой экипировки"
 date = "2025-07-26"
 description = "Трейл Wild Peak 12 км в Акташе на Алтае: первый горный забег, финиш 1:49:50 и обзор экипировки: кроссовки, рюкзак, палки, часы"
+race = { time = "1:49:50", name = "Wild Peak 12k", kind = "Трейл, 12 км", where = "Акташ, Алтай", place = "7 место из 17" }
 tags = [
     "12km",
     "Wild Peak",
