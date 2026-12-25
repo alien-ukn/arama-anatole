@@ -2,7 +2,7 @@
 author = "Arama Anna"
 title = "Karelia Tri Olympic 2023"
 date = "2023-07-01"
-description = "Karelia Tri Olympic 2023 гонка"
+description = "Karelia Tri 2023 в Петрозаводске, олимпийская дистанция: финиш 2:18:17, 1 место в категории и 2 место в абсолюте среди женщин"
 tags = [
     "1 место",
     "olympic",

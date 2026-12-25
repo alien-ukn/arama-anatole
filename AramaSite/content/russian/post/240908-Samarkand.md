@@ -2,7 +2,7 @@
 author = "Arama Anna"
 title = "Challenge Samarkand 2024"
 date = "2024-09-08"
-description = "Challenge Samarkand Half 2024 гонка"
+description = "Победа в абсолюте на Challenge Samarkand 2024 с результатом 4:45:21: погода от +11 до +33°C, трасса, ветер и старт рядом с мировой элитой"
 tags = [
     "half",
     "Challenge",
