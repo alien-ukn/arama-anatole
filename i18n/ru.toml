@@ -1,0 +1,60 @@
+[category]
+other = "категория"
+
+[tag]
+other = "тег"
+
+[reading_time]
+other = "{{ .Count }} мин"
+
+[old_content_warning]
+one = "Внимание: этой записи больше {{ .Count }} дня. Информация могла устареть."
+other = "Внимание: этой записи больше {{ .Count }} дней. Информация могла устареть."
+
+[page_not_found]
+other = "Страница не найдена"
+
+[page_does_not_exist]
+other = "К сожалению, такой страницы нет."
+
+[head_back]
+other = "Вернуться на <a href=\"{{ . }}\">главную</a>."
+
+[comments]
+other = "комментарии"
+
+[send]
+other = "Отправить"
+
+[read_more]
+other = "Читать дальше"
+
+[name]
+other = "Имя"
+
+[email]
+other = "Email"
+
+[message]
+other = "Сообщение"
+
+[warning]
+other = "Внимание"
+
+[info]
+other = "Информация"
+
+[update]
+other = "Обновление"
+
+[series_posts]
+other = "Записи из этой серии"
+
+[related_posts]
+other = "Похожие записи"
+
+[toc]
+other = "Содержание"
+
+[ariaLanguage]
+other = "Язык: "
