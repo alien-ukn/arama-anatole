@@ -2,7 +2,7 @@
 author = "Arama Anna"
 title = "Challenge Samarkand 2025"
 date = "2025-08-24"
-description = "Challenge Samarkand Half 2025 гонка"
+description = "Challenge Samarkand 2025 с травмой стопы: лучший темп плавания на половинке, финиш 5:43:58 и 3 место в категории 18-24. Честный рассказ о гонке"
 tags = [
     "half",
     "Challenge",

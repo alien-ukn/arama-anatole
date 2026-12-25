@@ -2,7 +2,7 @@
 author = "Arama Anna"
 title = "Challenge The Championship Šamorín 2025"
 date = "2025-05-18"
-description = "Challenge The Championship Šamorín"
+description = "Challenge The Championship 2025 в Шаморине, Словакия: первая крупная мировая гонка, финиш 4:30:57 и 2 место в категории F18-24"
 tags = [
     "half",
     "Challenge",

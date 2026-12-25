@@ -2,7 +2,7 @@
 author = "Arama Anna"
 title = "IronStar Крылатское Half 2024"
 date = "2024-08-25"
-description = "IronStar Крылатское Half 2024 гонка"
+description = "IronStar Крылатское 2024 в Москве, половинка: финиш 4:48:01 и 9 место среди PRO. Впечатления от каждого этапа гонки"
 tags = [
     "half",
     "ironstar"

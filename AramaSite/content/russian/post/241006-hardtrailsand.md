@@ -2,7 +2,7 @@
 author = "Arama Anna"
 title = "Hard trail Sand 2024"
 date = "2024-10-06"
-description = "Hard trail Sand 2024"
+description = "Hard Trail Sand 2024 в Семиозерье: первые 30 км трейла, песчаные горы, броды по горло и болота. Финиш 3:41:24 и море удовольствия"
 tags = [
     "30km",
     "Hard Trail Sand"

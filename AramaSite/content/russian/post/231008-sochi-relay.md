@@ -2,7 +2,7 @@
 author = "Arama Anna"
 title = "IronStar Сочи Olympic relay 2023"
 date = "2023-10-08"
-description = "IronStar Сочи Olympic relay 2023"
+description = "Эстафета IronStar Сочи 2023 на олимпийской дистанции: плавание 1500 м и 1 место среди женских команд"
 tags = [
     "1 место",
     "olympic",
