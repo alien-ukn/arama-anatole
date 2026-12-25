@@ -46,7 +46,7 @@ toc = true
 # contentratio = 0.6
 
 [simpleAnalytics]
-enable = true
+enable = false
 # customurl = "https://analytics.example.com"
 
 [plausibleAnalytics]
