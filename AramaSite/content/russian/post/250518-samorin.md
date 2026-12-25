@@ -1,8 +1,8 @@
 +++
 author = "Arama Anna"
-title = "Challenge The Champiomship Šamorín 2025"
+title = "Challenge The Championship Šamorín 2025"
 date = "2025-05-18"
-description = "Challenge The Champiomship Šamorín"
+description = "Challenge The Championship Šamorín"
 tags = [
     "half",
     "Challenge",
@@ -20,7 +20,7 @@ categories = [
 <!--more-->
 ## О гонке
 
-[Challenge The Champiomship Šamorín](https://thechampionship.de/)
+[Challenge The Championship Šamorín](https://thechampionship.de/)
 
 **Дата:** 18.05.2025  
 **Место проведения:** Шаморин, Словакия  

@@ -1,0 +1,6 @@
+{{- /* Как встроенный figure, но с loading="lazy". Поддерживает src, alt, class, caption. */ -}}
+{{- $src := .Get "src" -}}
+{{- with .Page.Resources.Get $src -}}{{- $src = .RelPermalink -}}{{- end -}}
+<figure{{ with .Get "class" }} class="{{ . }}"{{ end }}><img src="{{ $src }}" alt="{{ .Get "alt" }}" loading="lazy">
+{{- with .Get "caption" }}<figcaption><p>{{ . | markdownify }}</p></figcaption>{{ end -}}
+</figure>

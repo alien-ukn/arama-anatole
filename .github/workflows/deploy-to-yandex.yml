@@ -24,8 +24,7 @@ jobs:
 
       - name: Build site
         working-directory: ./AramaSite
-        run: hugo --gc --minify --themesDir ../.. --layoutDir ../layouts
-
+        run: hugo --gc --minify
 
       - name: Install rclone
         run: |
@@ -47,9 +46,16 @@ jobs:
 
       - name: Deploy to Yandex Cloud
         run: |
+            # Картинки, стили и скрипты: кэш на сутки
             rclone sync ./AramaSite/public yandex:${{ secrets.S3_BUCKET }} \
+            --exclude "*.{html,xml}" \
             --header-upload "Cache-Control: public, max-age=86400" \
-            --cache-info-age=24h \
             --s3-acl=public-read \
             --s3-no-head-object
-#            --progress \
+            # Страницы и RSS: 10 минут. --ignore-times перезаливает все, чтобы заголовок обновился везде
+            rclone sync ./AramaSite/public yandex:${{ secrets.S3_BUCKET }} \
+            --include "*.{html,xml}" \
+            --ignore-times \
+            --header-upload "Cache-Control: public, max-age=600" \
+            --s3-acl=public-read \
+            --s3-no-head-object

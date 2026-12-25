@@ -5,15 +5,15 @@ DefaultContentLanguage = "ru"
 defaultContentLanguageInSubdir = false
 enableMissingTranslationPlaceholders = false
 
-title = "Arana Anna триатлет, тренер"
+title = "Arama Anna триатлет, тренер"
 
-# theme as hugo module
-theme = ["github.com/lxndrblz/anatole"]
-# theme as git submodule
-#theme = "anatole"
+# Тема лежит в корне репозитория. Не добавлять theme = ...: сайт подключит сам себя
+# и каждая страница продублируется в /russian/
+layoutDir = "../layouts"
+i18nDir = "../i18n"
 
 assetDir= "../assets"
-staticDir = "../static"
+staticDir = ["static", "../static"]
 
 #verbose= true
 #verboseLog= true
