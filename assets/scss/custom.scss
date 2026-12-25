@@ -1,1 +1,71 @@
 // Define your own custom SCSS logic
+
+.post__content {
+  figure + figure {
+    margin-top: 16px;
+  }
+
+  a.profile-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    min-height: 44px;
+
+    i {
+      width: 20px;
+      font-size: 20px;
+      text-align: center;
+    }
+
+    img {
+      margin: 0;
+    }
+  }
+
+  a.contact-button {
+    display: inline-block;
+    margin: 8px 0;
+    padding: 12px 24px;
+    border-radius: 4px;
+    background: #3f6a9c;
+    color: #fff;
+    font-weight: 600;
+
+    &:hover {
+      background: #2f5380;
+    }
+  }
+}
+
+// На телефоне полная шапка только на главной
+@media screen and (max-width: 960px) {
+  .sidebar--compact {
+    margin-top: 56px; // под закреплённой панелью меню
+
+    .sidebar__introduction {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 30px;
+    }
+
+    .sidebar__introduction-profileimage {
+      width: 44px;
+      height: 44px;
+    }
+
+    .sidebar__introduction-title {
+      margin: 0;
+
+      a {
+        font-size: 1.8rem;
+      }
+    }
+
+    .sidebar__introduction-description,
+    .sidebar__list {
+      display: none;
+    }
+  }
+}

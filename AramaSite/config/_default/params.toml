@@ -31,7 +31,8 @@ listDateFormat = "02.01.2006"
 # postSectionName = "blog"
 relatedPosts =false
 numberOfRelatedPosts = 2
-# disableTitleCapitalization = true
+disableTitleCapitalization = true
+disableArchiveTitleStyling = true
 disableLanguageSwitchingButton = true
 
 

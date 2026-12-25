@@ -16,32 +16,24 @@ ICON X-Tri winner🥇🏔️
 
 Long distance (226) national Champion 🥇🥈🥇
 
-<a href="https://tristats.ru/rus/profile/gosteva-mariya" target="_blank" style="text-decoration: none; color: #333; display: flex; align-items: center;">
-  <span style="display: inline-block; width: 20px; height: 20px; margin-right: 8px;">
-    <img src="https://tristats.ru/images/favicon-32x32.png" alt="tristats.ru Icon" style="width: 100%; height: 100%; object-fit: contain; pointer-events: none;">
-  </span>
+<a class="profile-link" href="https://tristats.ru/rus/profile/gosteva-mariya" target="_blank" rel="noopener">
+  <img src="https://tristats.ru/images/favicon-32x32.png" alt="" width="20" height="20">
   tristats.ru Gosteva Mariya
 </a>
 
 
-<a href="https://www.instagram.com/rusirongirl" target="_blank" style="text-decoration: none; color: #333; transition: color 0.3s;" >
-  <i class="fa-brands fa-instagram" style="font-size: 20px; color: #0088cc; margin-right: 8px"></i>
+<a class="profile-link" href="https://www.instagram.com/rusirongirl" target="_blank" rel="noopener">
+  <i class="fa-brands fa-instagram" aria-hidden="true"></i>
   rusirongirl
 </a>
 
-<br>
-
-<a href="https://t.me/mgtriathlon" target="_blank" style="text-decoration: none; color: #333; transition: color 0.3s;">
-  <i class="fa-brands fa-telegram" style="font-size: 20px; color: #0088cc; margin-right: 8px;"></i>
+<a class="profile-link" href="https://t.me/mgtriathlon" target="_blank" rel="noopener">
+  <i class="fa-brands fa-telegram" aria-hidden="true"></i>
   MG Triathlon
 </a>
 
-<br>
-
-<a href="https://itra.run/api/RunnerSpace/GetRunnerSpace?runnerString=wCHjT3bactu1%2FSfy950qeQ%3D%3D" target="_blank" style="text-decoration: none; color: #333; display: flex; align-items: center;">
-  <span style="display: inline-block; width: 20px; height: 20px; margin-right: 8px;">
-    <img src="https://itra.run/images/icons/symbol-ITRA.png" alt="ITRA Icon" style="width: 100%; height: 100%; object-fit: contain; pointer-events: none;">
-  </span>
+<a class="profile-link" href="https://itra.run/api/RunnerSpace/GetRunnerSpace?runnerString=wCHjT3bactu1%2FSfy950qeQ%3D%3D" target="_blank" rel="noopener">
+  <img src="https://itra.run/images/icons/symbol-ITRA.png" alt="" width="20" height="20">
   ITRA ID 4139021
 </a>
 
@@ -51,18 +43,14 @@ Long distance (226) national Champion 🥇🥈🥇
 
 50 x Ironman, triathlon coach, best IM time 8.09.47
 
-<a href="https://tristats.ru/rus/profile/lyatskiy-andrey" target="_blank" style="text-decoration: none; color: #333; display: flex; align-items: center;">
-  <span style="display: inline-block; width: 20px; height: 20px; margin-right: 8px;">
-    <img src="https://tristats.ru/images/favicon-32x32.png" alt="tristats.ru Icon" style="width: 100%; height: 100%; object-fit: contain; pointer-events: none;">
-  </span>
+<a class="profile-link" href="https://tristats.ru/rus/profile/lyatskiy-andrey" target="_blank" rel="noopener">
+  <img src="https://tristats.ru/images/favicon-32x32.png" alt="" width="20" height="20">
   tristats.ru  Lyatskiy Andrey
 </a>
 
-<a href="https://www.instagram.com/andrey_lyatskiy" target="_blank" style="text-decoration: none; color: #333; transition: color 0.3s;" >
-  <i class="fa-brands fa-instagram" style="font-size: 20px; color: #0088cc; margin-right: 8px"></i>
+<a class="profile-link" href="https://www.instagram.com/andrey_lyatskiy" target="_blank" rel="noopener">
+  <i class="fa-brands fa-instagram" aria-hidden="true"></i>
   andrey_lyatskiy
 </a>
-
-<br>
 
 {{< figure src="/images/lyatsky.jpg" alt="Ляцкий Андрей" class="small" >}}
