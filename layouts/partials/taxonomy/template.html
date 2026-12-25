@@ -8,6 +8,8 @@
     {{- $item := replace . "#" "%23" -}}
     {{- $item = replace $item "." "%2e" -}}
     {{- $link := ( printf "%s/%s/" $linkBase ( $item | urlize ) ) | relLangURL -}}
+    {{- /* urlize схлопывает " - ", а адрес страницы тега нет: берем настоящий адрес */ -}}
+    {{- with site.GetPage (printf "/%s/%s" $linkBase .) -}}{{- $link = .RelPermalink -}}{{- end -}}
     <a class="{{ $linkClass }}" href="{{ $link }}">{{- . -}}</a>
   {{- end -}}
 </span>
