@@ -22,8 +22,8 @@
   <meta name="author" content="{{ .Site.Params.author }}" />
   <meta
     name="description"
-    content="{{ if .Params.description }}
-      {{- .Params.description -}}
+    content="{{ if .Description }}
+      {{- .Description -}}
     {{ else }}
       {{- .Site.Params.description -}}
     {{ end }}"
@@ -37,7 +37,7 @@
 
 
   <!-- CSS -->
-  {{ if eq .Site.Language.LanguageDirection "rtl" }}
+  {{ if eq .Site.Language.Direction "rtl" }}
     {{ $sassTemplate := resources.Get "scss/anatole.rtl.scss" }}
     {{ $style := $sassTemplate | resources.ExecuteAsTemplate "scss/main.rtl.scss" . | css.Sass | resources.Minify | resources.Fingerprint }}
     <link

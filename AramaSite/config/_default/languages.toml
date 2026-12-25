@@ -1,11 +1,11 @@
 #[en]
 #title = "My blog"
 #weight = 1
-#LanguageName = "EN"
+#label = "EN"
 #contentDir = "content/english"
 
 [ru]
 title = "Блог"
 weight = 1
-LanguageName = "RU"
+label = "RU"
 contentDir = "content/russian"
